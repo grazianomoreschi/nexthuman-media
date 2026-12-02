@@ -1,5 +1,11 @@
 # Learnings (newest first)
 
+## 2026-12-02 13:05 (mid-day review)
+- ALERT: thirty-fourth day with no reel (queue empty since 29/10 22:00). Views today 6, reach 5, 0 shares, 0 profile visits. Followers 6, flat.
+- Baseline (last 10, 3 h+): skip 36.3%, watch 43.8% (12.6 s), median 1,354 views. No reel < 72 h; all at their ceiling.
+- YouTube 25,638 views (flat), 14 subscribers, 10 Shorts still private. No comments. No rule changed status, no experiment open (E5 still only proposed).
+- Instagram token expires around 22/12 (20 days): renew before then.
+
 ## 2026-12-01 23:05 (end-of-day review)
 - ALERT: thirty-third day with no reel (queue empty since 29/10 22:00). Day: 6 views, reach 5, 0 shares, 0 profile visits, followers 6 (flat).
 - Baseline (last 10, 3 h+): skip 36.3%, watch 43.8% (12.6 s), median 1,354 views. No reel < 72 h; all at their ceiling.
