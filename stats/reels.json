@@ -39,8 +39,8 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 39.2,
   "post_hour": 22,
-  "age_h": 985.1,
-  "views_per_h": 1.4
+  "age_h": 999.1,
+  "views_per_h": 1.3
  },
  {
   "platform": "Instagram",
@@ -82,8 +82,8 @@
   "comment_rate_pct": 0.08,
   "watch_pct": 51.9,
   "post_hour": 16,
-  "age_h": 991.1,
-  "views_per_h": 1.6
+  "age_h": 1005.1,
+  "views_per_h": 1.5
  },
  {
   "platform": "Instagram",
@@ -125,7 +125,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 45.0,
   "post_hour": 10,
-  "age_h": 997.1,
+  "age_h": 1011.1,
   "views_per_h": 1.2
  },
  {
@@ -168,7 +168,7 @@
   "comment_rate_pct": 0.25,
   "watch_pct": 38.7,
   "post_hour": 6,
-  "age_h": 1001.1,
+  "age_h": 1015.1,
   "views_per_h": 1.4
  },
  {
@@ -211,7 +211,7 @@
   "comment_rate_pct": 0.18,
   "watch_pct": 46.4,
   "post_hour": 2,
-  "age_h": 1005.1,
+  "age_h": 1019.1,
   "views_per_h": 1.3
  },
  {
@@ -257,7 +257,7 @@
   "comment_rate_pct": 0.75,
   "watch_pct": 31.1,
   "post_hour": 22,
-  "age_h": 1009.1,
+  "age_h": 1023.1,
   "views_per_h": 0.1
  },
  {
@@ -304,7 +304,7 @@
   "comment_rate_pct": 0.57,
   "watch_pct": 40.4,
   "post_hour": 16,
-  "age_h": 1015.1,
+  "age_h": 1029.1,
   "views_per_h": 0.2
  },
  {
@@ -350,7 +350,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 42.5,
   "post_hour": 10,
-  "age_h": 1021.1,
+  "age_h": 1035.1,
   "views_per_h": 1.3
  },
  {
@@ -397,7 +397,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 65.9,
   "post_hour": 6,
-  "age_h": 1025.1,
+  "age_h": 1039.1,
   "views_per_h": 1.5
  },
  {
@@ -443,8 +443,8 @@
   "comment_rate_pct": 0.08,
   "watch_pct": 55.0,
   "post_hour": 2,
-  "age_h": 1029.1,
-  "views_per_h": 1.5
+  "age_h": 1043.1,
+  "views_per_h": 1.4
  },
  {
   "platform": "Instagram",
@@ -486,7 +486,7 @@
   "comment_rate_pct": 0.53,
   "watch_pct": 53.1,
   "post_hour": 22,
-  "age_h": 1033.1,
+  "age_h": 1047.1,
   "views_per_h": 0.2
  },
  {
@@ -529,7 +529,7 @@
   "comment_rate_pct": 0.16,
   "watch_pct": 69.0,
   "post_hour": 19,
-  "age_h": 1036.1,
+  "age_h": 1050.1,
   "views_per_h": 1.8
  },
  {
@@ -572,7 +572,7 @@
   "comment_rate_pct": 0.11,
   "watch_pct": 42.9,
   "post_hour": 17,
-  "age_h": 1037.5,
+  "age_h": 1051.5,
   "views_per_h": 1.1
  },
  {
@@ -615,7 +615,7 @@
   "comment_rate_pct": 0.17,
   "watch_pct": 54.5,
   "post_hour": 13,
-  "age_h": 1042.1,
+  "age_h": 1056.1,
   "views_per_h": 1.4
  },
  {
@@ -658,8 +658,8 @@
   "comment_rate_pct": 0.08,
   "watch_pct": 50.0,
   "post_hour": 10,
-  "age_h": 1045.1,
-  "views_per_h": 1.5
+  "age_h": 1059.1,
+  "views_per_h": 1.4
  },
  {
   "platform": "Instagram",
@@ -701,7 +701,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 38.0,
   "post_hour": 6,
-  "age_h": 1049.1,
+  "age_h": 1063.1,
   "views_per_h": 1.3
  },
  {
@@ -744,7 +744,7 @@
   "comment_rate_pct": 0.57,
   "watch_pct": 36.9,
   "post_hour": 2,
-  "age_h": 1053.1,
+  "age_h": 1067.1,
   "views_per_h": 0.2
  },
  {
@@ -787,7 +787,7 @@
   "comment_rate_pct": 0.78,
   "watch_pct": 28.5,
   "post_hour": 22,
-  "age_h": 1057.1,
+  "age_h": 1071.1,
   "views_per_h": 0.1
  },
  {
@@ -831,7 +831,7 @@
   "comment_rate_pct": 0.1,
   "watch_pct": 55.4,
   "post_hour": 19,
-  "age_h": 1060.1,
+  "age_h": 1074.1,
   "views_per_h": 1.3
  },
  {
@@ -874,7 +874,7 @@
   "comment_rate_pct": 0.88,
   "watch_pct": 36.5,
   "post_hour": 16,
-  "age_h": 1063.1,
+  "age_h": 1077.1,
   "views_per_h": 0.1
  },
  {
@@ -917,7 +917,7 @@
   "comment_rate_pct": 0.56,
   "watch_pct": 43.5,
   "post_hour": 13,
-  "age_h": 1066.1,
+  "age_h": 1080.1,
   "views_per_h": 0.2
  },
  {
@@ -960,7 +960,7 @@
   "comment_rate_pct": 0.9,
   "watch_pct": 39.2,
   "post_hour": 10,
-  "age_h": 1069.1,
+  "age_h": 1083.1,
   "views_per_h": 0.1
  },
  {
@@ -1003,7 +1003,7 @@
   "comment_rate_pct": 0.07,
   "watch_pct": 59.9,
   "post_hour": 6,
-  "age_h": 1073.1,
+  "age_h": 1087.1,
   "views_per_h": 1.8
  },
  {
@@ -1046,8 +1046,8 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 47.5,
   "post_hour": 2,
-  "age_h": 1077.1,
-  "views_per_h": 1.3
+  "age_h": 1091.1,
+  "views_per_h": 1.2
  },
  {
   "platform": "Instagram",
@@ -1090,8 +1090,8 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 39.0,
   "post_hour": 22,
-  "age_h": 1081.1,
-  "views_per_h": 1.3
+  "age_h": 1095.1,
+  "views_per_h": 1.2
  },
  {
   "platform": "Instagram",
@@ -1134,7 +1134,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 39.3,
   "post_hour": 19,
-  "age_h": 1084.1,
+  "age_h": 1098.1,
   "views_per_h": 1.3
  },
  {
@@ -1178,8 +1178,8 @@
   "comment_rate_pct": 0.08,
   "watch_pct": 55.8,
   "post_hour": 16,
-  "age_h": 1087.1,
-  "views_per_h": 1.5
+  "age_h": 1101.1,
+  "views_per_h": 1.4
  },
  {
   "platform": "Instagram",
@@ -1187,7 +1187,7 @@
   "posted": "2026-10-25 10:03",
   "title": "Your cut heals. But only to about 80% of its old strength. 🩹",
   "link": "https://www.instagram.com/reel/De6VxWkD_F_/",
-  "views": 1584,
+  "views": 1585,
   "reach": 1185,
   "likes": 12,
   "comments": 1,
@@ -1196,7 +1196,7 @@
   "interactions": 16,
   "avg_watch_s": 10.5,
   "skip_rate_pct": 29.1,
-  "total_watch_min": 211.6,
+  "total_watch_min": 212.0,
   "episode": "ep26_cut_en",
   "pillar": "body",
   "topic": "skin",
@@ -1222,7 +1222,7 @@
   "comment_rate_pct": 0.08,
   "watch_pct": 52.5,
   "post_hour": 10,
-  "age_h": 1093.1,
+  "age_h": 1107.1,
   "views_per_h": 1.4
  },
  {
@@ -1266,7 +1266,7 @@
   "comment_rate_pct": 0.06,
   "watch_pct": 80.0,
   "post_hour": 6,
-  "age_h": 1097.1,
+  "age_h": 1111.1,
   "views_per_h": 1.9
  },
  {
@@ -1310,7 +1310,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 56.8,
   "post_hour": 2,
-  "age_h": 1101.1,
+  "age_h": 1115.1,
   "views_per_h": 1.3
  },
  {
@@ -1348,7 +1348,7 @@
   "comment_rate_pct": 0.13,
   "watch_pct": 30.7,
   "post_hour": 22,
-  "age_h": 1105.1,
+  "age_h": 1119.1,
   "views_per_h": 0.8
  },
  {
@@ -1386,7 +1386,7 @@
   "comment_rate_pct": 0.09,
   "watch_pct": 37.0,
   "post_hour": 16,
-  "age_h": 1111.1,
+  "age_h": 1125.1,
   "views_per_h": 1.2
  },
  {
@@ -1424,7 +1424,7 @@
   "comment_rate_pct": 0.88,
   "watch_pct": 28.0,
   "post_hour": 10,
-  "age_h": 1117.1,
+  "age_h": 1131.1,
   "views_per_h": 0.1
  },
  {
@@ -1462,7 +1462,7 @@
   "comment_rate_pct": 0.85,
   "watch_pct": 20.9,
   "post_hour": 6,
-  "age_h": 1121.1,
+  "age_h": 1135.1,
   "views_per_h": 0.1
  },
  {
@@ -1500,7 +1500,7 @@
   "comment_rate_pct": 0.87,
   "watch_pct": 25.6,
   "post_hour": 2,
-  "age_h": 1125.1,
+  "age_h": 1139.1,
   "views_per_h": 0.1
  },
  {
@@ -1538,7 +1538,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 41.7,
   "post_hour": 22,
-  "age_h": 1129.1,
+  "age_h": 1143.1,
   "views_per_h": 1.3
  },
  {
@@ -1576,7 +1576,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 18.9,
   "post_hour": 16,
-  "age_h": 1135.1,
+  "age_h": 1149.1,
   "views_per_h": 0.1
  },
  {
@@ -1614,7 +1614,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 24.2,
   "post_hour": 10,
-  "age_h": 1141.1,
+  "age_h": 1155.1,
   "views_per_h": 0.1
  },
  {
@@ -1652,7 +1652,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 30.6,
   "post_hour": 6,
-  "age_h": 1145.1,
+  "age_h": 1159.1,
   "views_per_h": 0.1
  },
  {
@@ -1690,7 +1690,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 25.5,
   "post_hour": 2,
-  "age_h": 1149.1,
+  "age_h": 1163.1,
   "views_per_h": 0.1
  },
  {
@@ -1728,7 +1728,7 @@
   "comment_rate_pct": 0.0,
   "watch_pct": 28.1,
   "post_hour": 22,
-  "age_h": 1152.9,
+  "age_h": 1166.9,
   "views_per_h": 0.1
  },
  {
@@ -1764,7 +1764,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1030.8,
+  "age_h": 1044.8,
   "views_per_h": 0.0
  },
  {
@@ -1800,7 +1800,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1030.8,
+  "age_h": 1044.8,
   "views_per_h": 0.0
  },
  {
@@ -1826,7 +1826,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1030.8,
+  "age_h": 1044.8,
   "views_per_h": 0.0
  },
  {
@@ -1862,7 +1862,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1030.8,
+  "age_h": 1044.8,
   "views_per_h": 0.0
  },
  {
@@ -1898,7 +1898,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1030.8,
+  "age_h": 1044.8,
   "views_per_h": 0.0
  },
  {
@@ -1934,7 +1934,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.18,
   "post_hour": 22,
-  "age_h": 1033.1,
+  "age_h": 1047.1,
   "views_per_h": 1.1
  },
  {
@@ -1970,7 +1970,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.09,
   "post_hour": 19,
-  "age_h": 1036.1,
+  "age_h": 1050.1,
   "views_per_h": 3.3
  },
  {
@@ -2006,7 +2006,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 16,
-  "age_h": 1039.1,
+  "age_h": 1053.1,
   "views_per_h": 1.3
  },
  {
@@ -2042,7 +2042,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 13,
-  "age_h": 1042.1,
+  "age_h": 1056.1,
   "views_per_h": 1.1
  },
  {
@@ -2078,7 +2078,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 10,
-  "age_h": 1045.1,
+  "age_h": 1059.1,
   "views_per_h": 1.0
  },
  {
@@ -2114,7 +2114,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 6,
-  "age_h": 1049.1,
+  "age_h": 1063.1,
   "views_per_h": 1.1
  },
  {
@@ -2150,7 +2150,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 2,
-  "age_h": 1053.1,
+  "age_h": 1067.1,
   "views_per_h": 0.9
  },
  {
@@ -2189,7 +2189,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1054.9,
+  "age_h": 1068.9,
   "views_per_h": 0.0
  },
  {
@@ -2229,7 +2229,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1054.9,
+  "age_h": 1068.9,
   "views_per_h": 0.0
  },
  {
@@ -2268,7 +2268,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1054.9,
+  "age_h": 1068.9,
   "views_per_h": 0.0
  },
  {
@@ -2308,7 +2308,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1054.9,
+  "age_h": 1068.9,
   "views_per_h": 0.0
  },
  {
@@ -2347,7 +2347,7 @@
   "save_rate_pct": null,
   "comment_rate_pct": null,
   "post_hour": 0,
-  "age_h": 1054.9,
+  "age_h": 1068.9,
   "views_per_h": 0.0
  },
  {
@@ -2383,7 +2383,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 22,
-  "age_h": 1057.1,
+  "age_h": 1071.1,
   "views_per_h": 1.0
  },
  {
@@ -2420,7 +2420,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 19,
-  "age_h": 1060.1,
+  "age_h": 1074.1,
   "views_per_h": 0.2
  },
  {
@@ -2456,7 +2456,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 16,
-  "age_h": 1063.1,
+  "age_h": 1077.1,
   "views_per_h": 1.1
  },
  {
@@ -2492,7 +2492,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 13,
-  "age_h": 1066.1,
+  "age_h": 1080.1,
   "views_per_h": 1.3
  },
  {
@@ -2528,7 +2528,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 10,
-  "age_h": 1069.1,
+  "age_h": 1083.1,
   "views_per_h": 0.3
  },
  {
@@ -2565,7 +2565,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 10,
-  "age_h": 1069.1,
+  "age_h": 1083.1,
   "views_per_h": 0.9
  },
  {
@@ -2601,7 +2601,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 6,
-  "age_h": 1073.1,
+  "age_h": 1087.1,
   "views_per_h": 1.1
  },
  {
@@ -2637,7 +2637,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 2,
-  "age_h": 1077.1,
+  "age_h": 1091.1,
   "views_per_h": 0.4
  },
  {
@@ -2674,7 +2674,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 22,
-  "age_h": 1081.1,
+  "age_h": 1095.1,
   "views_per_h": 1.2
  },
  {
@@ -2684,7 +2684,7 @@
   "title": "Doctors can break your legs to make you taller 🦵",
   "link": "https://youtube.com/shorts/UntyDe4D4QQ",
   "status": "public",
-  "views": 438,
+  "views": 439,
   "likes": 1,
   "comments": 0,
   "episode": "ep28_taller_en",
@@ -2711,7 +2711,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 19,
-  "age_h": 1084.1,
+  "age_h": 1098.1,
   "views_per_h": 0.4
  },
  {
@@ -2722,7 +2722,7 @@
   "link": "https://youtube.com/shorts/aePKO5hVYxc",
   "status": "public",
   "views": 1275,
-  "likes": 23,
+  "likes": 22,
   "comments": 0,
   "episode": "ep27_bones_en",
   "pillar": "body",
@@ -2743,12 +2743,12 @@
   ],
   "hook": "YOUR BONES ARE STRONGER THAN *CONCRETE*.",
   "first_timer_at_s": 0.0,
-  "like_rate_pct": 1.8,
+  "like_rate_pct": 1.73,
   "share_rate_pct": 0.0,
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 16,
-  "age_h": 1087.1,
+  "age_h": 1101.1,
   "views_per_h": 1.2
  },
  {
@@ -2785,8 +2785,8 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 6,
-  "age_h": 1097.1,
-  "views_per_h": 1.2
+  "age_h": 1111.1,
+  "views_per_h": 1.1
  },
  {
   "platform": "YouTube",
@@ -2822,7 +2822,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 2,
-  "age_h": 1101.1,
+  "age_h": 1115.1,
   "views_per_h": 1.3
  },
  {
@@ -2853,7 +2853,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 22,
-  "age_h": 1105.1,
+  "age_h": 1119.1,
   "views_per_h": 0.0
  },
  {
@@ -2884,7 +2884,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 16,
-  "age_h": 1111.1,
+  "age_h": 1125.1,
   "views_per_h": 0.0
  },
  {
@@ -2915,7 +2915,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.0,
   "post_hour": 10,
-  "age_h": 1117.1,
+  "age_h": 1131.1,
   "views_per_h": 1.1
  },
  {
@@ -2946,7 +2946,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.33,
   "post_hour": 6,
-  "age_h": 1121.1,
+  "age_h": 1135.1,
   "views_per_h": 1.1
  },
  {
@@ -2977,7 +2977,7 @@
   "save_rate_pct": 0.0,
   "comment_rate_pct": 0.16,
   "post_hour": 2,
-  "age_h": 1125.1,
+  "age_h": 1139.1,
   "views_per_h": 0.6
  }
 ]
